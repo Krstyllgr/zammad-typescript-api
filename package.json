@@ -1,0 +1,47 @@
+{
+  "name": "zammad-typescript-api",
+  "version": "1.0.0",
+  "description": "TypeScript wrapper client for the Zammad REST API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "zammad",
+    "api",
+    "typescript",
+    "client",
+    "tickets",
+    "helpdesk",
+    "support"
+  ],
+  "author": "Kristyl Alegre",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/zammad-typescript-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/zammad-typescript-api/issues"
+  },
+  "homepage": "https://github.com/yourusername/zammad-typescript-api#readme",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "rimraf": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
